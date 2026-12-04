@@ -1,9 +1,5 @@
 # MQST-Net
 
-MQST-Net 模型实现，实验配置由使用者提供。
-
-PyTorch implementation of MQST-Net. Supply your own model settings, data preparation, and training procedure.
-
 ## Usage
 
 Install the dependencies with `python -m pip install -r requirements.txt`. From the repository root, import `MQSTNet` with `from model import MQSTNet`.
