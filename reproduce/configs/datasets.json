@@ -1,0 +1,106 @@
+{
+  "PEMS03": {
+    "display": "PeMSD3",
+    "nodes": 358,
+    "path": "PEMS03/pems03.npz",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "PEMS04": {
+    "display": "PeMSD4",
+    "nodes": 307,
+    "path": "PEMS04/pems04.npz",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "PEMS07": {
+    "display": "PeMSD7",
+    "nodes": 883,
+    "path": "PEMS07/pems07.npz",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "PEMS08": {
+    "display": "PeMSD8",
+    "nodes": 170,
+    "path": "PEMS08/pems08.npz",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "wave_DongHai": {
+    "display": "East China Sea WH",
+    "nodes": 90,
+    "path": "ocean/wave_DongHai.npz",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "wave_NanHai": {
+    "display": "South China Sea WH",
+    "nodes": 91,
+    "path": "ocean/wave_NanHai.npz",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "ETTm1": {
+    "display": "ETTm1",
+    "nodes": 7,
+    "path": "ETT/ETTm1.csv",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "ETTm2": {
+    "display": "ETTm2",
+    "nodes": 7,
+    "path": "ETT/ETTm2.csv",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "ETTh1": {
+    "display": "ETTh1",
+    "nodes": 7,
+    "path": "ETT/ETTh1.csv",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "ETTh2": {
+    "display": "ETTh2",
+    "nodes": 7,
+    "path": "ETT/ETTh2.csv",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "weather": {
+    "display": "Weather",
+    "nodes": 21,
+    "path": "weather/weather.csv",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "solar": {
+    "display": "Solar",
+    "nodes": 137,
+    "path": "solar/solar_AL.txt",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  },
+  "electricity": {
+    "display": "Electricity",
+    "nodes": 321,
+    "path": "electricity/electricity.csv",
+    "start_time": null,
+    "calendar": "file_timestamp_or_relative_Monday",
+    "column_wise": false
+  }
+}

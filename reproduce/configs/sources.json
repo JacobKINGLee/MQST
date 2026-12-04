@@ -1,0 +1,12 @@
+{
+  "STIDGCN": {
+    "repository": "https://github.com/Aoyu-Liu/STIDGCN.git",
+    "commit": "4422502460a51bb86e3b9c64f794925cf5f747fb",
+    "checkout": ["/model.py", "/README.md", "/LICENSE"]
+  },
+  "Time-Series-Library": {
+    "repository": "https://github.com/thuml/Time-Series-Library.git",
+    "commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+    "checkout": ["/models/", "/layers/", "/utils/", "/README.md", "/LICENSE"]
+  }
+}

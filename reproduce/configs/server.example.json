@@ -1,0 +1,6 @@
+{
+  "data_root": "/path/to/data",
+  "output_root": "/path/to/mqst_results",
+  "device": "cuda:0",
+  "num_threads": 4
+}

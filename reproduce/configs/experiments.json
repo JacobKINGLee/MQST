@@ -1,0 +1,6742 @@
+[
+  {
+    "id": "M001",
+    "dataset": "PEMS03",
+    "display": "PeMSD3",
+    "history": 12,
+    "horizon": 12,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M002",
+    "dataset": "PEMS04",
+    "display": "PeMSD4",
+    "history": 12,
+    "horizon": 12,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M003",
+    "dataset": "PEMS07",
+    "display": "PeMSD7",
+    "history": 12,
+    "horizon": 12,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M004",
+    "dataset": "PEMS08",
+    "display": "PeMSD8",
+    "history": 12,
+    "horizon": 12,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M005",
+    "dataset": "wave_DongHai",
+    "display": "East China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M006",
+    "dataset": "wave_DongHai",
+    "display": "East China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M007",
+    "dataset": "wave_DongHai",
+    "display": "East China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M008",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M009",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M010",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original"
+  },
+  {
+    "id": "M011",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M012",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M013",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M014",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M015",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M016",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M017",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M018",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M019",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M020",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M021",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M022",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M023",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M024",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M025",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M026",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M027",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M028",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M029",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M030",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M031",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M032",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M033",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M034",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M035",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M036",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M037",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "M038",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Full",
+    "group": "main",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B001",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B002",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B003",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B004",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B005",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B006",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B007",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B008",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B009",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B010",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B011",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B012",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B013",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B014",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B015",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B016",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B017",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B018",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B019",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B020",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B021",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B022",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B023",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B024",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B025",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B026",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B027",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B028",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B029",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 96,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B030",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 192,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B031",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 336,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B032",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 720,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B033",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 96,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B034",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 192,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B035",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 336,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B036",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 720,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B037",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 96,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B038",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 192,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B039",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 336,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B040",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 720,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B041",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 96,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B042",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 192,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B043",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 336,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B044",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 720,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B045",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 96,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B046",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 192,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B047",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 336,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B048",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 720,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B049",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 96,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B050",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 192,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B051",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 336,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B052",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 720,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B053",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B054",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B055",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B056",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "Crossformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 256,
+      "d_ff": 512,
+      "e_layers": 2
+    }
+  },
+  {
+    "id": "B057",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 96,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B058",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 192,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B059",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 336,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B060",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 720,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B061",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 96,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B062",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 192,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B063",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 336,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B064",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 720,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B065",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 96,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B066",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 192,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B067",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 336,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B068",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 720,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B069",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 96,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B070",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 192,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B071",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 336,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B072",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 720,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B073",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 96,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B074",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 192,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B075",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 336,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B076",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 720,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B077",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 96,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B078",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 192,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B079",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 336,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B080",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 720,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B081",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B082",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B083",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B084",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "TimesNet",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized",
+    "overrides": {
+      "d_model": 32,
+      "d_ff": 32
+    }
+  },
+  {
+    "id": "B085",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 96,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B086",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 192,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B087",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 336,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B088",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 720,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B089",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 96,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B090",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 192,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B091",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 336,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B092",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 720,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B093",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 96,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B094",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 192,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B095",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 336,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B096",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 720,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B097",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 96,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B098",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 192,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B099",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 336,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B100",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 720,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B101",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 96,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B102",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 192,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B103",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 336,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B104",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 720,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B105",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 96,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B106",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 192,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B107",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 336,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B108",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 720,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B109",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B110",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B111",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B112",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "Autoformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B113",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 96,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B114",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 192,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B115",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 336,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B116",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 720,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B117",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 96,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B118",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 192,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B119",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 336,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B120",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 720,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B121",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 96,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B122",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 192,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B123",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 336,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B124",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 720,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B125",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 96,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B126",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 192,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B127",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 336,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B128",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 720,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B129",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 96,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B130",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 192,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B131",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 336,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B132",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 720,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B133",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 96,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B134",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 192,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B135",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 336,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B136",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 720,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B137",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B138",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B139",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "B140",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "FEDformer",
+    "variant": "Full",
+    "group": "baseline",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "K001",
+    "dataset": "PEMS03",
+    "display": "PeMSD3",
+    "history": 12,
+    "horizon": 12,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 48
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K002",
+    "dataset": "PEMS04",
+    "display": "PeMSD4",
+    "history": 12,
+    "horizon": 12,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 32
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K003",
+    "dataset": "PEMS07",
+    "display": "PeMSD7",
+    "history": 12,
+    "horizon": 12,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 48
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K004",
+    "dataset": "PEMS08",
+    "display": "PeMSD8",
+    "history": 12,
+    "horizon": 12,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 128
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K005",
+    "dataset": "wave_DongHai",
+    "display": "East China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 32
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K006",
+    "dataset": "wave_DongHai",
+    "display": "East China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 32
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K007",
+    "dataset": "wave_DongHai",
+    "display": "East China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 32
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K008",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 32
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K009",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 32
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K010",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "STIDGCN",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": null,
+    "reported_scale": "original",
+    "overrides": {
+      "channels": 32
+    },
+    "scope": "prespecified representative trained competitor; not claimed strongest among every historical table entry"
+  },
+  {
+    "id": "K011",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B001"
+  },
+  {
+    "id": "K012",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B002"
+  },
+  {
+    "id": "K013",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B003"
+  },
+  {
+    "id": "K014",
+    "dataset": "ETTm1",
+    "display": "ETTm1",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B004"
+  },
+  {
+    "id": "K015",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B005"
+  },
+  {
+    "id": "K016",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B006"
+  },
+  {
+    "id": "K017",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B007"
+  },
+  {
+    "id": "K018",
+    "dataset": "ETTm2",
+    "display": "ETTm2",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B008"
+  },
+  {
+    "id": "K019",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B009"
+  },
+  {
+    "id": "K020",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B010"
+  },
+  {
+    "id": "K021",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B011"
+  },
+  {
+    "id": "K022",
+    "dataset": "ETTh1",
+    "display": "ETTh1",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B012"
+  },
+  {
+    "id": "K023",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B013"
+  },
+  {
+    "id": "K024",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B014"
+  },
+  {
+    "id": "K025",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B015"
+  },
+  {
+    "id": "K026",
+    "dataset": "ETTh2",
+    "display": "ETTh2",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B016"
+  },
+  {
+    "id": "K027",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B017"
+  },
+  {
+    "id": "K028",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B018"
+  },
+  {
+    "id": "K029",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B019"
+  },
+  {
+    "id": "K030",
+    "dataset": "weather",
+    "display": "Weather",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B020"
+  },
+  {
+    "id": "K031",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B021"
+  },
+  {
+    "id": "K032",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B022"
+  },
+  {
+    "id": "K033",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B023"
+  },
+  {
+    "id": "K034",
+    "dataset": "solar",
+    "display": "Solar",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B024"
+  },
+  {
+    "id": "K035",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B025"
+  },
+  {
+    "id": "K036",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B026"
+  },
+  {
+    "id": "K037",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B027"
+  },
+  {
+    "id": "K038",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "iTransformer",
+    "variant": "Full",
+    "group": "competitor",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": false,
+    "parent": null,
+    "reported_scale": "standardized",
+    "alias_of": "B028"
+  },
+  {
+    "id": "A001",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o TFD",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A002",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o DEKND",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A003",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o LGCDGC",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A004",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o DGCN",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A005",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o SConv",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A006",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o Trend-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A007",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "Sum Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A008",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "Concat-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A009",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "Gated Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A010",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o TFD",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A011",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o DEKND",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A012",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o LGCDGC",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A013",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o DGCN",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A014",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o SConv",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A015",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o Trend-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A016",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "Sum Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A017",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "Concat-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A018",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "Gated Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A019",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o TFD",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A020",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o DEKND",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A021",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o LGCDGC",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A022",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o DGCN",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A023",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o SConv",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A024",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o Trend-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A025",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "Sum Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A026",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "Concat-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A027",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "Gated Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "A028",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o TFD",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A029",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o DEKND",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A030",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o LGCDGC",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A031",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o DGCN",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A032",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o SConv",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A033",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o Trend-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A034",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Sum Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A035",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Concat-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A036",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Gated Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A037",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o TFD",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A038",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o DEKND",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A039",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o LGCDGC",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A040",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o DGCN",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A041",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o SConv",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A042",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o Trend-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A043",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Sum Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A044",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Concat-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A045",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Gated Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A046",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o TFD",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A047",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o DEKND",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A048",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o LGCDGC",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A049",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o DGCN",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A050",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o SConv",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A051",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o Trend-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A052",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Sum Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A053",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Concat-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A054",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Gated Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A055",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o TFD",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A056",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o DEKND",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A057",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o LGCDGC",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A058",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o DGCN",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A059",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o SConv",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A060",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o Trend-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A061",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Sum Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A062",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Concat-MLP",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "A063",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Gated Fusion",
+    "group": "ablation",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "Q001",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "Directed Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "Q002",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "Symmetric Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "Q003",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "Directed Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "Q004",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "Symmetric Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "Q005",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "Directed Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "Q006",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "Symmetric Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "Q007",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Directed Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "Q008",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "Symmetric Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "Q009",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Directed Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "Q010",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "Symmetric Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "Q011",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Directed Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "Q012",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "Symmetric Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "Q013",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Directed Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "Q014",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "Symmetric Top-K",
+    "group": "direction",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P001",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o LL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P002",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o LG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P003",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o HL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P004",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 1,
+    "model": "MQST-Net",
+    "variant": "w/o HG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M008",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P005",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o LL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P006",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o LG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P007",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o HL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P008",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 4,
+    "model": "MQST-Net",
+    "variant": "w/o HG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M009",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P009",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o LL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P010",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o LG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P011",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o HL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P012",
+    "dataset": "wave_NanHai",
+    "display": "South China Sea WH",
+    "history": 12,
+    "horizon": 8,
+    "model": "MQST-Net",
+    "variant": "w/o HG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M010",
+    "reported_scale": "original"
+  },
+  {
+    "id": "P013",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o LL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P014",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o LG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P015",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o HL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P016",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 96,
+    "model": "MQST-Net",
+    "variant": "w/o HG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M035",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P017",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o LL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P018",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o LG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P019",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o HL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P020",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 192,
+    "model": "MQST-Net",
+    "variant": "w/o HG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M036",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P021",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o LL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P022",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o LG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P023",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o HL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P024",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 336,
+    "model": "MQST-Net",
+    "variant": "w/o HG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M037",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P025",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o LL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P026",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o LG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P027",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o HL",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  },
+  {
+    "id": "P028",
+    "dataset": "electricity",
+    "display": "Electricity",
+    "history": 96,
+    "horizon": 720,
+    "model": "MQST-Net",
+    "variant": "w/o HG",
+    "group": "mask",
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "enabled": true,
+    "parent": "M038",
+    "reported_scale": "standardized"
+  }
+]

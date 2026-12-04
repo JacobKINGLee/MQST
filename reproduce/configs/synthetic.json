@@ -1,0 +1,154 @@
+{
+  "spec": {
+    "length": 4096,
+    "nodes": 32,
+    "history": 32,
+    "horizon": 8,
+    "local_coverage": 0.25,
+    "noise_std": 0.05,
+    "rho": 0.0,
+    "perturbation_multiplier": 1.25,
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "wave": "db1",
+    "level": 1,
+    "epochs": 100,
+    "probe_ridge_alpha": 1.0,
+    "probe_stride": 32,
+    "origin": "relative_Monday_00:00"
+  },
+  "scenarios": [
+    {
+      "id": "S001",
+      "kind": "single",
+      "factor": 0,
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S002",
+      "kind": "single",
+      "factor": 1,
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S003",
+      "kind": "single",
+      "factor": 2,
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S004",
+      "kind": "single",
+      "factor": 3,
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S005",
+      "kind": "mixed_intervention",
+      "factor": 0,
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S006",
+      "kind": "mixed_intervention",
+      "factor": 1,
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S007",
+      "kind": "mixed_intervention",
+      "factor": 2,
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S008",
+      "kind": "mixed_intervention",
+      "factor": 3,
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S009",
+      "kind": "noise",
+      "noise": 0.0,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S010",
+      "kind": "noise",
+      "noise": 0.1,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S011",
+      "kind": "noise",
+      "noise": 0.3,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S012",
+      "kind": "coverage",
+      "noise": 0.05,
+      "coverage": 0.125,
+      "rho": 0.0
+    },
+    {
+      "id": "S013",
+      "kind": "coverage",
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S014",
+      "kind": "coverage",
+      "noise": 0.05,
+      "coverage": 0.5,
+      "rho": 0.0
+    },
+    {
+      "id": "S015",
+      "kind": "correlation",
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.0
+    },
+    {
+      "id": "S016",
+      "kind": "correlation",
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.5
+    },
+    {
+      "id": "S017",
+      "kind": "correlation",
+      "noise": 0.05,
+      "coverage": 0.25,
+      "rho": 0.9
+    }
+  ]
+}

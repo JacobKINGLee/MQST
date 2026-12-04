@@ -1,0 +1,119 @@
+{
+  "PEMS03": {
+    "relative_path": "PEMS03/pems03.npz",
+    "sha256": "34859517425eded66a0014db63de54b95d0428c38890741a1710ed4d3b043de8",
+    "shape": [
+      26208,
+      358,
+      1
+    ]
+  },
+  "PEMS04": {
+    "relative_path": "PEMS04/pems04.npz",
+    "sha256": "95a3c9b720fffdb85f0330d09bfab41b0b3cad0ca86c0d7d5f3accacb4ac999a",
+    "shape": [
+      16992,
+      307,
+      1
+    ]
+  },
+  "PEMS07": {
+    "relative_path": "PEMS07/pems07.npz",
+    "sha256": "a07887e610aa986276209bc9384d14ed7858fdcad1ded67f53dca19eb828600b",
+    "shape": [
+      28224,
+      883,
+      1
+    ]
+  },
+  "PEMS08": {
+    "relative_path": "PEMS08/pems08.npz",
+    "sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+    "shape": [
+      17856,
+      170,
+      1
+    ]
+  },
+  "wave_DongHai": {
+    "relative_path": "ocean/wave_DongHai.npz",
+    "sha256": "fe494d3cdf3df7e4ce71428c51b38bfbcea66edf9acf912e8dea1e2a122544bb",
+    "shape": [
+      30187,
+      90,
+      1
+    ]
+  },
+  "wave_NanHai": {
+    "relative_path": "ocean/wave_NanHai.npz",
+    "sha256": "f01503fafcc45913d569720f03a362bfffa2cd4f0e6d5f9c3305e994e7d7ced9",
+    "shape": [
+      30121,
+      91,
+      1
+    ]
+  },
+  "ETTm1": {
+    "relative_path": "ETT/ETTm1.csv",
+    "sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+    "shape": [
+      69680,
+      7,
+      1
+    ]
+  },
+  "ETTm2": {
+    "relative_path": "ETT/ETTm2.csv",
+    "sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+    "shape": [
+      69680,
+      7,
+      1
+    ]
+  },
+  "ETTh1": {
+    "relative_path": "ETT/ETTh1.csv",
+    "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "shape": [
+      17420,
+      7,
+      1
+    ]
+  },
+  "ETTh2": {
+    "relative_path": "ETT/ETTh2.csv",
+    "sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "shape": [
+      17420,
+      7,
+      1
+    ]
+  },
+  "weather": {
+    "relative_path": "weather/weather.csv",
+    "sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+    "shape": [
+      52696,
+      21,
+      1
+    ]
+  },
+  "solar": {
+    "relative_path": "solar/solar_AL.txt",
+    "sha256": "230327ef72d2abb387939d4a35d6fd34f1066071bc7c40ce7ecf5531a0122ac2",
+    "shape": [
+      52560,
+      137,
+      1
+    ]
+  },
+  "electricity": {
+    "relative_path": "electricity/electricity.csv",
+    "sha256": "7e45845d54c5219bad0ae6bc1b5316cf8ff9cead5d33fa998a5a51c2e4a497ad",
+    "shape": [
+      26304,
+      321,
+      1
+    ]
+  }
+}

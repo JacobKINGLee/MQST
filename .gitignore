@@ -231,3 +231,12 @@ results/
 *.ckpt
 *.npz
 *.npy
+
+# Local reproduction files
+reproduce/vendor/
+reproduce/configs/server.json
+reproduce/.local_deps/
+reproduce/validation/
+
+# The Python template ignores lib directories by default.
+!reproduce/core/lib/
