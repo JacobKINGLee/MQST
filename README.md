@@ -1,5 +1,16 @@
 # MQST-Net
 
+## Synthetic example
+
+From the repository root, install the dependencies and run the example.
+
+```bash
+python -m pip install -r requirements.txt
+python example_synthetic.py
+```
+
+The script runs a CPU forward pass with generated tensors and checks the forecast shape and finite values. Its settings are specific to this synthetic example.
+
 ## Usage
 
 Install the dependencies with `python -m pip install -r requirements.txt`. From the repository root, import `MQSTNet` with `from model import MQSTNet`.
