@@ -36,6 +36,10 @@ Use floating-point `observations` shaped `[batch, input_features, nodes, history
 
 The neighborhood indices and mask are discrete, so forecasting-loss gradients do not reach the dependency scoring projections.
 
+## Planned updates
+
+We plan to publish the full experimental scripts, including data preprocessing, training, and evaluation, in future repository updates.
+
 ## License
 
 Released under the [MIT License](LICENSE).
