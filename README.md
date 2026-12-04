@@ -1,31 +1,34 @@
-# MQST
-Official repository for MQST-Net: A Multi-scale Four-Quadrant Spatio-Temporal Disentanglement Network for MTS Forecasting.
 # MQST-Net
 
-This repository is prepared for the implementation of **MQST-Net: A Multi-scale Four-Quadrant Spatio-Temporal Disentanglement Network for Multivariate Time Series Forecasting**.
+MQST-Net 模型实现，实验配置由使用者提供。
 
-The source code, dataset preprocessing scripts, experimental configurations, and running instructions will be released after the manuscript is accepted or upon publication.
+PyTorch implementation of MQST-Net. Supply your own model settings, data preparation, and training procedure.
 
-## Paper
+## Usage
 
-**Title:** Multi-scale Four-Quadrant Spatio-Temporal Disentanglement Network for Multivariate Time Series Forecasting
+Install the dependencies with `python -m pip install -r requirements.txt`. From the repository root, import `MQSTNet` with `from model import MQSTNet`.
 
-## Planned Release
+```python
+from model import MQSTNet
 
-The repository will include:
+model = MQSTNet(**settings)
+predictions = model(observations, calendar)
+```
 
-- Implementation of MQST-Net
-- Local--Global Competitive Attention (LGCA)
-- Branch-Relation Interaction (BRI)
-- Dataset preprocessing scripts
-- Dataset-specific configuration files
-- Training and evaluation scripts
-- Hyperparameter settings for reproducibility
+Provide these keys in your `settings` dictionary.
 
-## Citation
+| Keys | Meaning |
+| --- | --- |
+| `history`, `horizon`, `num_nodes`, `input_features`, `output_features` | Input and forecast dimensions. History must be at least two steps. |
+| `width`, `dependency_width`, `attention_heads` | Hidden width, dependency scoring width, and spatial attention head count. Hidden width must be divisible by the head count. |
+| `neighbor_capacity`, `recent_steps`, `mask_epsilon` | Neighborhood cap, recent-window length, and log-mask constant. The window must be shorter than the history, and the constant must be strictly between zero and one. |
+| `wavelet`, `wavelet_level`, `wavelet_mode` | PyWavelets wavelet name, decomposition level, and boundary mode compatible with the history length. |
+| `steps_per_day`, `trend_layers`, `event_kernel_sizes`, `diffusion_steps`, `dropout` | Daily calendar bins, trend residual blocks, a pair of temporal kernel widths, diffusion order, and dropout probability. |
 
-Citation information will be updated after publication.
+Use floating-point `observations` shaped `[batch, input_features, nodes, history]` and `calendar` shaped `[batch, history, nodes, 2]` on the same device as the model. The calendar channels store the zero-based daily slot divided by `steps_per_day` and the integer day-of-week in `[0, 6]`. The prediction tensor has shape `[batch, horizon, nodes, output_features]`.
+
+The neighborhood indices and mask are discrete, so forecasting-loss gradients do not reach the dependency scoring projections.
 
 ## License
 
-This project will be released under the MIT License.
+Released under the [MIT License](LICENSE).

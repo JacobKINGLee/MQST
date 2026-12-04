@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local model configuration and artifacts
+*.py[cod]
+.venv/
+.env*
+model_config.json
+checkpoints/
+data/
+logs/
+results/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
