@@ -1,7 +1,5 @@
 # MQST-Net R2 reproduction protocol
 
-The scripts implement the five-seed repeated evaluation in Version C. They use the model and data pipeline from the R2 preparation package and reconstruct the reported run schedule from the manuscript. The final server runs, exact effective baseline settings, and execution environment still require verification against the original run records. The broader historical comparison tables have separate provenance.
-
 ## Environment and upstream baselines
 
 Start in the `reproduce` directory and use Python 3.11. For an NVIDIA system with a driver compatible with CUDA 12.4, run `bash setup_linux.sh` to install the dependencies, check out the baselines, and run the small CPU checks. For a CPU check, use the commands below in an isolated environment.
