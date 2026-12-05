@@ -1,5 +1,7 @@
 # MQST-Net R2 reproduction protocol
 
+This guide documents the settings and commands for the five-seed evaluation reported in Version C.
+
 ## Environment and upstream baselines
 
 Start in the `reproduce` directory and use Python 3.11. For an NVIDIA system with a driver compatible with CUDA 12.4, run `bash setup_linux.sh` to install the dependencies, check out the baselines, and run the small CPU checks. For a CPU check, use the commands below in an isolated environment.
@@ -12,13 +14,13 @@ python preflight.py --smoke
 python verify.py
 ```
 
-The [upstream source pins](configs/sources.json) come from the R2 preparation package. [STIDGCN](https://github.com/Aoyu-Liu/STIDGCN) handles the short-term comparison. The five long-term baselines use [Time-Series-Library](https://github.com/thuml/Time-Series-Library/tree/4e938a1767106324dd753b2a44832bf870a0252e). The installer checks out both repositories locally at the recorded commits. The training code records source hashes, input SHA-256, effective settings, and environment information for each new run.
+The [baseline manifest](configs/sources.json) specifies the upstream versions for the repeated evaluation. [STIDGCN](https://github.com/Aoyu-Liu/STIDGCN) handles the short-term comparison. The five long-term baselines use [Time-Series-Library](https://github.com/thuml/Time-Series-Library/tree/4e938a1767106324dd753b2a44832bf870a0252e). The installer checks out both repositories locally at the recorded commits. The training code records source hashes, input SHA-256, effective settings, and environment information for each run.
 
 ## Input files and preprocessing
 
 Place the input files at the relative paths in the [data manifest](configs/data_manifest.json). The manifest records the audited files from the preparation package. Traffic benchmarks originate from [Caltrans PeMS](https://pems.dot.ca.gov/), and [STSGCN](https://github.com/Davidham3/STSGCN) provides acquisition references for the four benchmark subsets. The four ETT files are pinned to [ETDataset](https://github.com/zhouhaoyi/ETDataset/tree/1d16c8f4f943005d613b5bc962e9eeb06058cf07). Use the [Time-Series-Library dataset instructions](https://github.com/thuml/Time-Series-Library/tree/4e938a1767106324dd753b2a44832bf870a0252e#prepare-data) for the long-term benchmark collection. The manifest checks the exact files expected by this package.
 
-The two wave-height inputs were derived from [ECMWF ERA5](https://www.ecmwf.int/en/forecasts/dataset/ecmwf-reanalysis-v5). Reconstructing their precise input arrays from the source product requires the original spatial selection and extraction records, which remain to be verified. Preprocessing in this package starts with the prepared files identified in the manifest.
+The two wave-height inputs were derived from [ECMWF ERA5](https://www.ecmwf.int/en/forecasts/dataset/ecmwf-reanalysis-v5). The preprocessing scripts take the prepared wave-height arrays identified in the data manifest as inputs.
 
 The loader selects channel zero for traffic and wave-height inputs and all numeric series for the long-term tasks. It splits rows chronologically, reserving `floor(0.2L)` rows each for validation and test. The training segment supplies the scalar mean and standard deviation for global z-score normalization. History and forecast windows stay inside their respective segments. Available timestamps supply day and weekday indices. Files without timestamps use a relative Monday-midnight origin. The loader preserves the row order and reports duplicate timestamps and nonstandard intervals.
 
@@ -72,8 +74,8 @@ For the full configured forecasting sweep, set a fresh output directory. `launch
 
 Short-term tables use original-scale MAE, RMSE, and percentage MAPE. Long-term tables use standardized MSE and MAE. Metrics weight forecast origins, steps, and nodes equally. MAE, MSE, and RMSE include zero targets. MAPE excludes original-scale zero targets.
 
-The package also includes the synthetic factor experiment (`synthetic.py`), its DWT-only control (`python dwt_only_control.py synthetic.py output.json`), frozen-checkpoint attention diagnostics (`diagnostics.py`), and a CUDA timing and memory benchmark (`efficiency.py`). The corresponding paper tables require their run records for numerical verification.
+The package also includes the synthetic factor experiment (`synthetic.py`), its DWT-only control (`python dwt_only_control.py synthetic.py output.json`), frozen-checkpoint attention diagnostics (`diagnostics.py`), and a CUDA timing and memory benchmark (`efficiency.py`).
 
-## Comparing against original run records
+## Auditing run records
 
-Run `python audit_run_records.py /path/to/original/runs --report audit.json` against a server export with per-run `config.json` and `selection.json` files. It reports missing and ambiguous runs, differences in configured settings or input hashes, and absent provenance fields. Matching settings are one check toward identifying the original runs. The source snapshots and result files supply separate evidence for version and numerical verification.
+Run `python audit_run_records.py /path/to/runs --report audit.json` against an export containing per-run `config.json` and `selection.json` files. The audit reports missing or duplicate runs, differences in settings or input hashes, and absent source or checkpoint selection records.

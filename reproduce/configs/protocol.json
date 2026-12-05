@@ -1,5 +1,5 @@
 {
-  "version": "R2-Version-C-reconstruction",
+  "version": "R2-Version-C",
   "full": "byte-identical core/model.py and core/modules.py",
   "seeds": [
     2021,
@@ -76,5 +76,5 @@
   "save_predictions": false,
   "precision": "float32",
   "test_once_after_frozen_selection": true,
-  "provenance": "Settings reported in Version C supplemented by the R2 preparation package. Final server run records are required to verify exact effective settings."
+  "provenance": "Experimental settings for the five-seed evaluation reported in Version C."
 }

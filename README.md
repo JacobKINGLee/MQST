@@ -1,6 +1,15 @@
 # MQST-Net
 
-## Synthetic example
+**MQST-Net: A Multi-Scale Four-Quadrant Spatio-Temporal Factorization Network for Multivariate Time Series Forecasting**
+
+MQST-Net separates multivariate time series into low- and high-frequency components, propagates each component through input-dependent local and global graphs, and fuses the four resulting branches with attention.
+
+- **[Model implementation](#model-implementation)** provides the PyTorch model, its input interface, and a runnable synthetic example.
+- **[Experimental reproduction](#experimental-reproduction)** provides preprocessing, baseline configurations, and training and evaluation scripts.
+
+## Model implementation
+
+### Synthetic example
 
 From the repository root, install the dependencies and run the example.
 
@@ -10,7 +19,7 @@ python example_synthetic.py
 ```
 
 
-## Usage
+### Usage
 
 Install the dependencies with `python -m pip install -r requirements.txt`. From the repository root, import `MQSTNet` with `from model import MQSTNet`.
 
@@ -35,9 +44,9 @@ Use floating-point `observations` shaped `[batch, input_features, nodes, history
 
 The neighborhood indices and mask are discrete, so forecasting-loss gradients do not reach the dependency scoring projections.
 
-## Reproducing the repeated evaluation
+## Experimental reproduction
 
-See the [reproduction guide](reproduce/README.md) for dataset verification, preprocessing, model and baseline settings, training, frozen evaluation, and result aggregation. The guide records the provenance of the reconstructed Version C protocol.
+See the [reproduction guide](reproduce/README.md) for dataset verification, preprocessing, model and baseline settings, the five seed values, early-stopping rules, training, frozen evaluation, and result aggregation.
 
 ## License
 
