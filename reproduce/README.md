@@ -1,6 +1,6 @@
-# MQST-Net R2 reproduction protocol
+# MQST-Net reproduction protocol
 
-This guide documents the settings and commands for the five-seed evaluation reported in Version C.
+This guide documents the settings and commands for the five-seed evaluation.
 
 ## Environment and upstream baselines
 
