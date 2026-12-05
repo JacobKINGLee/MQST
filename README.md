@@ -9,7 +9,6 @@ python -m pip install -r requirements.txt
 python example_synthetic.py
 ```
 
-The script runs a CPU forward pass with generated tensors and checks the forecast shape and finite values. Its settings are specific to this synthetic example.
 
 ## Usage
 
