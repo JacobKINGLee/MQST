@@ -15,7 +15,14 @@
   ],
   "zero_policy": "include all finite targets; MAPE excludes zero denominators",
   "aggregation": "all test origins x all forecast steps x all nodes, equal element weight",
-  "normalization": "global training-only z-score (current implementation)",
+  "normalization": {
+    "fit": "training split only",
+    "short_term": "global",
+    "long_term": "per_variable",
+    "ddof": 0,
+    "zero_std_scale": 1,
+    "mae_original": "mean of absolute standardized errors multiplied by the corresponding training scale before reduction"
+  },
   "time_origin": "file timestamps when present; otherwise explicit relative Monday, not verified civil calendar",
   "mqst": {
     "channels": 32,

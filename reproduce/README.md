@@ -22,7 +22,7 @@ Place the input files at the relative paths in the [data manifest](configs/data_
 
 The two wave-height inputs were derived from [ECMWF ERA5](https://www.ecmwf.int/en/forecasts/dataset/ecmwf-reanalysis-v5). The preprocessing scripts take the prepared wave-height arrays identified in the data manifest as inputs.
 
-The loader selects channel zero for traffic and wave-height inputs and all numeric series for the long-term tasks. It splits rows chronologically, reserving `floor(0.2L)` rows each for validation and test. The training segment supplies the scalar mean and standard deviation for global z-score normalization. History and forecast windows stay inside their respective segments. Available timestamps supply day and weekday indices. Files without timestamps use a relative Monday-midnight origin. The loader preserves the row order and reports duplicate timestamps and nonstandard intervals.
+The loader selects channel zero for traffic and wave-height inputs and all numeric series for the long-term tasks. It splits rows chronologically, reserving `floor(0.2L)` rows each for validation and test. History and forecast windows stay inside their respective segments. Available timestamps supply day and weekday indices. Files without timestamps use a relative Monday-midnight origin. The loader preserves the row order and reports duplicate timestamps and nonstandard intervals.
 
 ```bash
 python configure_server.py --data-root /path/to/data --output-root results --device cuda:0
@@ -31,6 +31,18 @@ python prepare_data.py --id M002
 ```
 
 The preflight checks all 13 input hashes, shapes, and nonempty windows. `prepare_data.py` uses the training loader to report split boundaries, window counts, normalization, and clock metadata for one setting. Use `--report path.json` to save the metadata. Use `--device cpu` when configuring a CPU workstation.
+
+## Normalization and evaluation
+
+Version 1.0.1 corrects the scaling of the seven long-term datasets in the released code. Version 1.0.0 applied global scaling to all datasets. Use a fresh output directory for the corrected workflow. Checkpoints and statistics from different preprocessing protocols are incompatible.
+
+- Traffic and wave height use one global mean and standard deviation per dataset, fitted across training times and nodes.
+- ETTh1, ETTh2, ETTm1, ETTm2, Electricity, Weather and Solar use per-variable z-scores. Each column uses its own training mean and population standard deviation. Validation and test reuse those statistics in the original column order. A zero standard deviation uses a divisor of one. Calendar features remain separate.
+- The dataset manifest selects the mode with `column_wise`. The loader fits the statistics before creating windows. The preflight report, data preparation report and run records store a scalar for each short-term statistic and one value per variable for each long-term statistic.
+- MQST-Net and STIDGCN optimize original-scale MAE. For standardized predictions and targets, multiply the absolute difference at each node by its training scale before averaging over samples, steps and nodes. The five long-term baselines optimize standardized MSE. Validation uses the corresponding training objective.
+- Long-term test MSE and MAE use per-variable standardized values. Short-term test metrics use original units. Inverse transformation broadcasts the scale and offset along the node dimension. The evaluator exports per-origin losses on the task's reporting scale.
+
+Run `python test_normalization.py` for CPU regression checks on generated data. For a real-data check, run `python prepare_data.py --id M011` with the configured inputs. ETTm1 should report seven means and seven scales. PeMSD4 (`M002`) should report one of each.
 
 ## Forecasting configurations
 

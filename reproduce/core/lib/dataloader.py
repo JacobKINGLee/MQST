@@ -48,9 +48,7 @@ def get_dataloader_stamp(args, normalizer="std", single=False):
     # Floor validation/test sizes and assign the remainder to training.
     train_end = length - int(length * args.val_ratio) - int(length * args.test_ratio)
     val_end = length - int(length * args.test_ratio)
-    axes = (0, 2) if args.column_wise else None
-    training = raw[:train_end]
-    scaler = StandardScaler(training.mean(axis=axes), training.std(axis=axes))
+    scaler = StandardScaler.fit(raw[:train_end], args.column_wise)
     normalized = scaler.transform(raw)
     stamps = _make_time_features(
         length, nodes, args.steps_per_day, timestamps, getattr(args, "start_time", None)

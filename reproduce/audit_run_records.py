@@ -21,6 +21,7 @@ def audit(root):
     jobs = read(configs / 'experiments.json')
     protocol = read(configs / 'protocol.json')
     data = read(configs / 'data_manifest.json')
+    datasets = read(configs / 'datasets.json')
     expected = {
         key(job, seed): (job, seed)
         for job in jobs if job['enabled'] and job['group'] in ('main', 'competitor', 'baseline')
@@ -54,6 +55,19 @@ def audit(root):
         mismatches.extend(f'unlisted_setting:{name}' for name in sorted(effective.keys() - settings.keys()))
         if record.get('data_sha256') != data[job['dataset']]['sha256']:
             mismatches.append('data_sha256')
+        ds = datasets[job['dataset']]
+        norm = record.get('normalization', {})
+        mode = 'per_variable' if ds['column_wise'] else 'global'
+        if norm.get('mode') != mode:
+            mismatches.append('normalization.mode')
+        for field in ('mean', 'std'):
+            values = norm.get(field)
+            if ds['column_wise']:
+                valid = isinstance(values, list) and len(values) == ds['nodes']
+            else:
+                valid = isinstance(values, (float, int))
+            if not valid:
+                mismatches.append('normalization.' + field)
         if not record.get('sources'):
             mismatches.append('source_hashes_missing')
         selection = path.with_name('selection.json')

@@ -43,7 +43,7 @@ def execute(job,seed,server,action):
         raise RuntimeError('CUDA is unavailable. Select an available device in the server configuration.')
     args,cfg,protocol,loaded=prepare(job,server);train,val,test,scaler=loaded
     seed_all(seed);out=Path(server['output_root'])/job['id']/f'seed_{seed}'
-    fingerprint=dict(job=job,seed=seed,config=cfg,protocol=protocol,data_sha256=digest(args.data_path),sources=source_hashes())
+    fingerprint=dict(job=job,seed=seed,config=cfg,protocol=protocol,normalization=scaler.metadata(),data_sha256=digest(args.data_path),sources=source_hashes())
     stable=dict(fingerprint);stable['job']={k:v for k,v in job.items() if k not in ('enabled','seeds','scope','alias_of')}
     key=canonical(stable)
     if action=='train':
@@ -54,7 +54,7 @@ def execute(job,seed,server,action):
             raise FileExistsError(f'{out}: partial or conflicting run. Archive this folder before rerunning; no silent overwrite.')
         out.mkdir(parents=True)
         config=dict(fingerprint=key,**fingerprint,split_boundaries=args.split_boundaries,time_origin=args.time_origin,
-            normalization=dict(mean=float(scaler.mean),std=float(scaler.std)),python=sys.version,torch=torch.__version__,
+            python=sys.version,torch=torch.__version__,
             numpy=np.__version__,platform=platform.platform(),
             gpu=torch.cuda.get_device_name(device) if device.type == 'cuda' else None,
             timestamp_metadata=getattr(args,'timestamp_metadata',None),resolved_args={k:v for k,v in vars(args).items() if k!='timestamps'})
@@ -72,6 +72,8 @@ def execute(job,seed,server,action):
         saved=read(parent/'config.json')
         if saved['sources']!=source_hashes() or saved['data_sha256']!=fingerprint['data_sha256'] or saved['protocol']!=protocol:
             raise RuntimeError('Checkpoint provenance does not match the frozen code/data/protocol.')
+        if saved.get('normalization') != scaler.metadata():
+            raise RuntimeError('Training and evaluation scaling statistics differ.')
         if lock['checkpoints'].get(f'{trainjob["id"]}/seed_{seed}')!=digest(parent/'best_model.pth'):
             raise RuntimeError('Checkpoint was not locked at freeze time.')
         if (out/'test_metrics.json').exists():raise FileExistsError('Test already evaluated. No silent repeated test selection.')

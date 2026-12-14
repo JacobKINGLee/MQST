@@ -47,10 +47,14 @@ def resolve(job,server):
     protocol=read(ROOT/'configs/protocol.json');ds=read(ROOT/'configs/datasets.json')[job['dataset']]
     section='mqst' if job['model']=='MQST-Net' else ('stidgcn' if job['model']=='STIDGCN' else 'baseline')
     cfg=dict(protocol[section]);cfg.update(job.get('overrides',{}))
+    mode = 'per_variable' if ds['column_wise'] else 'global'
+    task = 'long_term' if job['reported_scale'] == 'standardized' else 'short_term'
+    if mode != protocol['normalization'][task]:
+        raise ValueError(f"Inconsistent normalization for {job['dataset']}")
     path=Path(server['data_root'])/ds['path']
     if not path.exists():path=ROOT/'data_extra'/ds['path']
     args=SimpleNamespace(**cfg,data=job['dataset'],data_path=str(path),lag=job['history'],horizon=job['horizon'],
-        num_nodes=ds['nodes'],device=server['device'],val_ratio=.2,test_ratio=.2,column_wise=False,start_time=ds['start_time'])
+        num_nodes=ds['nodes'],device=server['device'],val_ratio=.2,test_ratio=.2,column_wise=ds['column_wise'],start_time=ds['start_time'])
     configure_dataset_args(args)
     return args,cfg,protocol
 def prepare(job,server):
@@ -72,7 +76,7 @@ def predict(model,job,x,y):
     calendar=y.clone();calendar[...,0]=0
     return model(x,calendar)
 def objective(pred,y,scaler,cfg):
-    if cfg['loss']=='mae_original':return (pred-y[...,:1]).abs().mean()*float(scaler.std)
+    if cfg['loss']=='mae_original':return scaler.original_mae(pred,y[...,:1])
     return (pred-y[...,:1]).square().mean()
 @torch.no_grad()
 def validation(model,job,loader,scaler,cfg,device):
@@ -110,11 +114,12 @@ def evaluate(model,job,loader,scaler,device,outdir,save_predictions=False):
     for x,y in loader:
         p=predict(model,job,x.to(device),y.to(device)).cpu().numpy();t=y[...,:1].numpy()
         a,b=standard.add(p,t)
-        raw_target=t*scaler.std+scaler.mean
-        # Restore exact original zeros after the float32 z-score round trip for MAPE masking.
-        normalized_zero=np.float32((np.float32(0)-scaler.mean)/scaler.std)
+        raw_target=scaler.inverse_transform(t)
+        # The scaler broadcasts on the node axis of [batch, horizon, node, 1].
+        # Restore exact original zeros for the MAPE denominator mask.
+        normalized_zero=scaler.transform(np.zeros((1,1,t.shape[-2],1),dtype=t.dtype))
         raw_target[t==normalized_zero]=0
-        ar,br=original.add(p*scaler.std+scaler.mean,raw_target)
+        ar,br=original.add(scaler.inverse_transform(p),raw_target)
         maes.append(ar if job['reported_scale']=='original' else a)
         mses.append(br if job['reported_scale']=='original' else b)
         if predfile is not None:predfile[seen:seen+len(x)]=p
@@ -123,6 +128,7 @@ def evaluate(model,job,loader,scaler,device,outdir,save_predictions=False):
     origins=np.arange(seen,dtype=np.int64)+loader.dataset.start_offset+job['history']
     np.savez_compressed(outdir/'origin_losses.npz',origin=origins,mae=np.concatenate(maes),mse=np.concatenate(mses))
     result=dict(original=original.result(),standardized=standard.result(),reported_scale=job['reported_scale'],
+        normalization=scaler.metadata(),
         origins=seen,horizon=job['horizon'],mape_unit='percent',aggregation='all origins, steps, nodes',
         zero_policy='all included except zero MAPE denominators')
     write(outdir/'test_metrics.json',result);return result

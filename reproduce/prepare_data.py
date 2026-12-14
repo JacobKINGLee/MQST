@@ -31,7 +31,7 @@ def main():
         'nodes': args.num_nodes,
         'split_boundaries': args.split_boundaries,
         'window_counts': dict(train=len(train.dataset), validation=len(validation.dataset), test=len(test.dataset)),
-        'normalization': dict(mean=float(scaler.mean), std=float(scaler.std)),
+        'normalization': scaler.metadata(),
         'steps_per_day': args.steps_per_day,
         'time_origin': args.time_origin,
         'timestamp_metadata': getattr(args, 'timestamp_metadata', None),

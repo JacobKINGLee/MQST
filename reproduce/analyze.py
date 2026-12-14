@@ -70,6 +70,7 @@ def compare_pair(root,left,right,metric):
         paths=[root/j/f'seed_{seed}' for j in (left,right)]
         configs=[read(p/'config.json') for p in paths]
         if configs[0]['data_sha256']!=configs[1]['data_sha256']:raise ValueError('Data digest mismatch')
+        if configs[0].get('normalization')!=configs[1].get('normalization'):raise ValueError('Normalization mismatch')
         if configs[0]['protocol']!=configs[1]['protocol']:raise ValueError('Protocol mismatch')
         arrays=[np.load(p/'origin_losses.npz',allow_pickle=False) for p in paths]
         if not np.array_equal(arrays[0]['origin'],arrays[1]['origin']):raise ValueError('Unpaired test origins')

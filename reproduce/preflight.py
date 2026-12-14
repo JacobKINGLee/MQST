@@ -8,6 +8,7 @@ from runtime import *
 from variants import make_mqst,mask_branch,Baseline,STIDGCNAdapter
 from lib.load_dataset import load_st_dataset
 from lib.dataloader import _make_time_features
+from lib.normalization import StandardScaler
 
 def smoke(device='cpu'):
     torch.set_num_threads(2);seed_all(2021);report=[]
@@ -74,8 +75,9 @@ def audit_data(server):
             stamps=_make_time_features(length,raw.shape[1],args.steps_per_day,getattr(args,'timestamps',None),args.start_time)
             windows={j['id']:[end-start-j['history']-j['horizon']+1 for start,end in [(0,a),(a,b),(b,length)]] for j in jobs if j['dataset']==name and j['group']=='main'}
             if min(v for values in windows.values() for v in values)<1:raise ValueError('Empty split windows')
+            scale=StandardScaler.fit(raw[:a],args.column_wise).metadata()
             row.update(status='PASS',sha256=digest(args.data_path),shape=list(raw.shape),finite=True,zero_fraction=float((raw==0).mean()),
-                split_boundaries=[0,a,b,length],train_mean=float(raw[:a].mean()),train_std=float(raw[:a].std()),windows=windows,
+                split_boundaries=[0,a,b,length],normalization=scale['mode'],train_mean=scale['mean'],train_std=scale['std'],windows=windows,
                 time_origin='file' if hasattr(args,'timestamps') else 'relative_Monday_00:00',wave=args.wave,level=args.level if hasattr(args,'level') else 1,
                 boundary_mode='symmetric',K=args.K,steps_per_day=args.steps_per_day)
             if name in manifest and row['sha256']!=manifest[name]['sha256']:raise ValueError('File SHA256 differs from audited source data')

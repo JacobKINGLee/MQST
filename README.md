@@ -46,6 +46,8 @@ The neighborhood indices and mask are discrete, so forecasting-loss gradients do
 
 ## Experimental reproduction
 
+Version 1.0.1 corrects the reproduction pipeline for long-term forecasting. Each variable uses its own training mean and standard deviation. Traffic and wave-height tasks retain one shared training mean and standard deviation per dataset. See the [normalization and evaluation details](reproduce/README.md#normalization-and-evaluation).
+
 See the [reproduction guide](reproduce/README.md) for dataset verification, preprocessing, model and baseline settings, the five seed values, early-stopping rules, training, frozen evaluation, and result aggregation.
 
 ## License
