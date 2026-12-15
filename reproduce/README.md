@@ -34,7 +34,7 @@ The preflight checks all 13 input hashes, shapes, and nonempty windows. `prepare
 
 ## Normalization and evaluation
 
-Version 1.0.1 corrects the scaling of the seven long-term datasets in the released code. Version 1.0.0 applied global scaling to all datasets. Use a fresh output directory for the corrected workflow. Checkpoints and statistics from different preprocessing protocols are incompatible.
+Fit all normalization statistics on the training split and reuse them for validation and testing. Keep runs with different preprocessing settings in separate output directories. Each checkpoint requires the statistics used during training.
 
 - Traffic and wave height use one global mean and standard deviation per dataset, fitted across training times and nodes.
 - ETTh1, ETTh2, ETTm1, ETTm2, Electricity, Weather and Solar use per-variable z-scores. Each column uses its own training mean and population standard deviation. Validation and test reuse those statistics in the original column order. A zero standard deviation uses a divisor of one. Calendar features remain separate.
